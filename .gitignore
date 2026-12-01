@@ -1,0 +1,23 @@
+notes.md
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data and models
+data/
+models/
+
+# Environment variables and credentials
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
